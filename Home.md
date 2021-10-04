@@ -1,5 +1,5 @@
 ### General Maintenance and Installation Guide
-- #### [Setting up new server (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/)
+- #### [Setting up new server (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/Setting-up-new-server)
 
 ### Digitální knihovna Arna Nováka / Digital Library of Arne Novák
 - #### [Dokumentace (cs)](https://github.com/ArtsFacultyMU/digitalia/wiki/Digit%C3%A1ln%C3%AD-knihovna-Arna-Nov%C3%A1ka)
