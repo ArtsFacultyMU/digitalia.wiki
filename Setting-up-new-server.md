@@ -1,5 +1,3 @@
-# Setting up new server
-
 The template server _UVT\UVT-provoz\FF\ubuntu-for-islandora_ in the university VMware infrastructure is used to create the new server. This template includes some basic settings (firewall, ssh keys, ...) and is ready for [Islandora installation via Ansible](https://islandora.github.io/documentation/installation/playbook/) (remote install). 
 
 1. Ask CIT FF for cloning the UVT\UVT-provoz\FF\ubuntu-for-islandora server to the new one (specify the domain name). CIT FF send notification (including IP address etc.) as soon as the new server is ready.
