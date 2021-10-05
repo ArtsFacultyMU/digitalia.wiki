@@ -29,7 +29,7 @@ The template server _UVT\UVT-provoz\FF\ubuntu-for-islandora_ in the university V
       1. `aptitude install bacula-client bacula-console`
       1. See the _distrib/bacula-fd.conf_ and _distrib/bconsole.conf_
    1. Set up Tripwire (see distrib/twpol.txt for an policy example including rules for Islandora dirs and files)
-   1. Ssk CIT FF for setting up Nagios checking
-   1. put the server under automatic maintenance. By default:
+   1. Set CIT FF for setting up Nagios checking
+   1. Put the server under automatic maintenance. By default:
       1. All system mail reports like Logwatch are sent to kic_admins
-      1. ... 
+      1. All servers have _unattended-upgrades_ switched on by default.
