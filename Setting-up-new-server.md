@@ -4,7 +4,7 @@ The template server _UVT\UVT-provoz\FF\ubuntu-for-islandora_ in the university V
 
 1. Change the server hostname and set up firewall. Following the guide [move_initial_distrib.txt](maintenance/docs/move_initial_distrib.txt). (Ansible playbook will be ready soon.)
 
-1. Install the Islandora: 
+1. Install Islandora: 
    1. Clone the actual playbook from [https://github.com/Islandora-Devops/islandora-playbook.git](https://github.com/Islandora-Devops/islandora-playbook.git)
    1. Change to the islandora-playbook dir and run: `cp -r inventory/vagrant inventory/production`
    1. Clone this repository [https://github.com/ArtsFacultyMU/digitalia.git](https://github.com/ArtsFacultyMU/digitalia.git)
