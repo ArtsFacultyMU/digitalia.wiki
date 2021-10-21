@@ -17,7 +17,7 @@ The template server _UVT\UVT-provoz\FF\ubuntu-for-islandora_ in the university V
 
 1. Move neccessary files to server (for securing Drupal etc.)
    1. Change back to digitalia/maintenance and run `./build_initial_distrib`
-   1. Copy archive to server `scp distrib.tar.bz2 root@<server>`
+   1. Copy archive to server `scp distrib.tar.bz2 root@<server>:`
 
 1. Finalize installation (securing Drupal, set up permissions etc.) **on the server side** 
    1. `cd /root/ && tar -jxvf distrib.tar.bz2`
