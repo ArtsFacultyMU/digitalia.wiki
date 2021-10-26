@@ -24,7 +24,7 @@ A more detailed [diagram of the architecture](https://islandora.github.io/docume
 
 Individual entries in the Projectiles database are stored as Drupal Nodes, grouped according to Content Type. The Projectiles database includes four content types: Culture, Site, Grave/Feature and Arrow. 
 
-Files are stored in the repository as Media; these are subsequently attached to individual Arrows. They represent the 3D models of arrows (OBJ and PLY formats), photographs and layouts from 3D models (TIFF, PNG and JPEG formats). Photos and drawings can be viewed online using OpenSeadragon. All files are available for download.  
+Files are stored in the repository as Media; these are subsequently attached to individual Arrows. They represent the 3D models of arrows (OBJ and PLY formats), photographs and layouts from 3D models (TIFF, PNG and JPEG formats). Photos and drawings can be viewed online using [PhotoSwipe](https://photoswipe.com/) viewer. All files are available for download.  
 
 ### Indexing and searching 
 
