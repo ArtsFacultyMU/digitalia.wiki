@@ -12,7 +12,7 @@ The target group includes archaeologists, researchers and those from the archaeo
 
 The technical background for the Projectiles factual database is managed by the Centre for Information Technologies of the Faculty of Arts, Masaryk University as part of the Digitalia MUNI ARTS digital library infrastructure. Mgr. et Mgr. Ludmila Kaňáková Hladíková, Ph.D. remains the administrator of metadata and data contained in the system, she is responsible for the professional quality of the content and ensures adding other sources and records to the system. In 2021, the Projectiles database was transferred to the existing Islandora system under the [LINDAT/CLARIAH-CZ project](https://lindat.mff.cuni.cz/). 
 
-##Technical implementation 
+## Technical implementation 
 
 The [Islandora](https://islandora.ca/) system is composed of several components: 
 - [Drupal](https://www.drupal.org/) is used to manage the contents of the repository and to store the metadata, while also providing a rich user interface. 
