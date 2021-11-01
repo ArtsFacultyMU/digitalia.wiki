@@ -15,7 +15,7 @@ The template server _UVT\UVT-provoz\FF\ubuntu-for-islandora_ in the university V
    1. `sed -i "s/\(login_.*\)/#\1/" roles/internal/Islandora-Devops.fcrepo/tasks/db-mysql.yml` (this corrects a known bug)
    1. `ansible-playbook -i inventory/production playbook.yml -e "islandora_distro=ubuntu/bionic64"` (this step may take up to 30 minutes)
 
-1. Move neccessary files to server (for securing Drupal etc.)
+1. Move neccessary files to a server (for securing Drupal etc.)
    1. Change back to digitalia/maintenance and run `./build_initial_distrib`
    1. Copy archive to server `scp distrib.tar.bz2 root@<server>:`
 
