@@ -7,3 +7,6 @@
 
 ### Projectiles Database
 - #### [Documentation (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/Projectiles-Database-Documentation)
+
+### Filmové Brno / Cinematic Brno
+- #### [Documentation (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/Cinematic-Brno-Documentation)
