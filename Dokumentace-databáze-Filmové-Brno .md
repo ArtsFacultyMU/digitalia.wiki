@@ -1,6 +1,6 @@
 **Kontaktní email**: <digitalia@phil.muni.cz>
 
-Aktualizováno: 23. 2. 2022
+Aktualizováno: 24. 2. 2022
 
 # Představení
 
@@ -209,6 +209,144 @@ exportu metadat v schématu DC se tyto Fields namapují na prvky schématu
 DC.
 
 Kompletní metadatové schéma faktografické databáze Filmové Brno.
+
+| Content type                       | Label                      | Machine name                   | Field type             |
+|------------------------------------|----------------------------|--------------------------------|------------------------|
+| Cinema                             | District                   | field_district                 | Entity reference       |
+|                                    | Identifier                 | field_identifier               | Text (plain)           |
+|                                    | Licence holder (company)   | field_licence_holder_company   | Entity reference       |
+|                                    | Licence holder (person)    | field_licence_holder_person    | Entity reference       |
+|                                    | Member of                  | field_member_of                | Entity reference       |
+|                                    | Model                      | field_model                    | Entity reference       |
+|                                    | Number of play days a week | field_play_days                | Text (plain)           |
+|                                    | Operator (company)         | field_operator_company         | Entity reference       |
+|                                    | Operator (person)          | field_operator_person          | Entity reference       |
+|                                    | Pricing                    | field_pricing                  | Text (plain)           |
+|                                    | Resources                  | field_resources                | Text (plain, long)     |
+|                                    | Seating                    | field_seating                  | Double Field           |
+|                                    | Special note               | field_special_note             | Text (plain, long)     |
+|                                    | Taxes                      | field_taxes                    | Text (plain)           |
+|                                    | Technical equipment        | field_technical_equipment      | Text (plain, long)     |
+|                                    |                            |                                |                        |
+| Cinema location                    | Title                      | title                          | Text (plain)           |
+|                                    | Address                    | field_address                  | Text (plain, long)     |
+|                                    | Cinema                     | field_cinema                   | Entity reference       |
+|                                    | From                       | field_from                     | Text (plain)           |
+|                                    | From (year)                | field_from_year                | Number (integer)       |
+|                                    | Geolocation                | field_geolocation              | Geolocation            |
+|                                    | To                         | field_to                       | Text (plain)           |
+|                                    | To (year)                  | field_to_year                  | Number (integer)       |
+|                                    |                            |                                |                        |
+| Cinema name                        | Title                      | title                          | Text (plain)           |
+|                                    | Cinema                     | field_cinema                   | Entity reference       |
+|                                    | From                       | field_from                     | Text (plain)           |
+|                                    | From (year)                | field_from_year                | Number (integer)       |
+|                                    | To                         | field_to                       | Text (plain)           |
+|                                    | To (year)                  | field_to_year                  | Number (integer)       |
+|                                    |                            |                                |                        |
+| Film                               | Title                      | title                          | Text (plain)           |
+|                                    | Cast                       | field_cast                     | Entity reference       |
+|                                    | Censorship                 | field_censorship               | Text (plain)           |
+|                                    | Censorship (access)        | field_censorship_access        | Text (plain)           |
+|                                    | Country                    | field_country                  | Entity reference       |
+|                                    | Directed by                | field_directed_by              | Entity reference       |
+|                                    | Distributor                | field_distributor              | Entity reference       |
+|                                    | Film version               | field_film_version             | Text (plain)           |
+|                                    | Identifier                 | field_identifier               | Text (plain)           |
+|                                    | Language                   | field_language                 | Entity reference       |
+|                                    | Length                     | field_length                   | Text (plain)           |
+|                                    | Member of                  | field_member_of                | Entity reference       |
+|                                    | Model                      | field_model                    | Entity reference       |
+|                                    | Note                       | field_note                     | Text (plain, long)     |
+|                                    | Original title             | field_original_title           | Text (plain)           |
+|                                    | Premiere (Brno)            | field_premiere_brno            | Date                   |
+|                                    | Premiere (CR)              | field_premiere_cr              | Date                   |
+|                                    | Producer                   | field_producer                 | Entity reference       |
+|                                    | Resources                  | field_resources                | Text (plain, long)     |
+|                                    | Title                      | field_title                    | Text (plain)           |
+|                                    | Web                        | field_web                      | Link                   |
+|                                    | Year                       | field_year                     | Number (integer)       |
+|                                    |                            |                                |                        |
+| Organisation                       | Title                      | title                          | Text (plain)           |
+|                                    | CFN                        | field_cfn                      | Link                   |
+|                                    | Identifier                 | field_identifier               | Text (plain)           |
+|                                    | IMDB                       | field_imdb                     | Link                   |
+|                                    | Organisation type          | field_organisation_type        | Entity reference       |
+|                                    | Resources                  | field_resources                | Text (plain, long)     |
+|                                    |                            |                                |                        |
+| Licence holder reference (company) | Company                    | field_company                  | Entity reference       |
+|                                    | Date                       | field_date                     | Text (plain)           |
+|                                    | Identifier                 | field_identifier               | Text (plain)           |
+|                                    |                            |                                |                        |
+| Licence holder reference (person)  | Date                       | field_date                     | Text (plain)           |
+|                                    | Identifier                 | field_identifier               | Text (plain)           |
+|                                    | Person                     | field_person                   | Entity reference       |
+|                                    |                            |                                |                        |
+| Narrator                           | Title                      | title                          | Text (plain)           |
+|                                    | Address (district)         | field_district                 | Entity reference       |
+|                                    | Class                      | field_class                    | Entity reference       |
+|                                    | Class (father)             | field_class_father             | Entity reference       |
+|                                    | Date of birth              | field_date_of_birth            | Entity reference       |
+|                                    | Education                  | field_education                | Entity reference       |
+|                                    | Father's nationality       | field_nationality_father       | Entity reference       |
+|                                    | Filename                   | field_filename                 | Text (plain)           |
+|                                    | Gender                     | field_sex                      | Entity reference       |
+|                                    | Identifier                 | field_identifier               | Text (plain)           |
+|                                    | Mother's nationality       | field_nationality_mother       | Entity reference       |
+|                                    |                            |                                |                        |
+| Number                             | Title                      | title                          | Text (plain)           |
+|                                    | Film                       | field_film                     | Entity reference       |
+|                                    | Genre                      | field_genre                    | Entity reference       |
+|                                    | Identifier                 | field_identifier               | Text (plain)           |
+|                                    | Note                       | field_note                     | Text (plain, long)     |
+|                                    | Number Description (CZ)    | field_number_description_cz    | Text (plain, long)     |
+|                                    | Number Description (DE)    | field_number_description_de    | Text (plain, long)     |
+|                                    | Order number               | field_order_number             | Text (plain)           |
+|                                    | Title (CZ)                 | field_title_cz                 | Text (plain)           |
+|                                    | Title (DE)                 | field_title_de                 | Text (plain)           |
+|                                    |                            |                                |                        |
+| Person                             | Title                      | title                          | Text (plain)           |
+|                                    | Activities                 | field_activities               | Entity reference       |
+|                                    | Biography                  | field_biography                | Text (plain, long)     |
+|                                    | Born                       | field_born                     | Date                   |
+|                                    | CSN                        | field_csn                      | Text (plain)           |
+|                                    | Died                       | field_died                     | Date                   |
+|                                    | Identifier                 | field_identifier               | Text (plain)           |
+|                                    | IMDB                       | field_imdb                     | Link                   |
+|                                    | Member of                  | field_member_of                | Entity reference       |
+|                                    | Model                      | field_model                    | Entity reference       |
+|                                    | Name                       | field_name                     | Double Field           |
+|                                    | Resources                  | field_resources                | Link                   |
+|                                    |                            |                                |                        |
+| Programme                          | Title                      | title                          | Text (plain)           |
+|                                    | Audience                   | field_audience                 | Entity reference       |
+|                                    | Cinema                     | field_cinema                   | Entity reference       |
+|                                    | End date                   | field_screening_days_to        | Date                   |
+|                                    | Identifier                 | field_identifier               | Text (plain)           |
+|                                    | Member of                  | field_member_of                | Entity reference       |
+|                                    | Model                      | field_model                    | Entity reference       |
+|                                    | Note                       | field_note                     | Text (plain, long)     |
+|                                    | Number of screenings       | field_number_of_screenings     | Number (integer)       |
+|                                    | Numbers                    | field_numbers                  | Entity reference       |
+|                                    | Programme Description (CZ) | field_programme_description_cz | Text (plain, long)     |
+|                                    | Programme Description (DE) | field_programme_description_de | Text (plain, long)     |
+|                                    | Programme publishing date  | field_program_publishing_date  | Date                   |
+|                                    | Start date                 | field_screening_days_from      | Date                   |
+|                                    |                            |                                |                        |
+| Quote                              | Title                      | title                          | Text (plain)           |
+|                                    | Cinema                     | field_cinema                   | Entity reference       |
+|                                    | Film                       | field_film                     | Entity reference       |
+|                                    | Film category              | field_film_category            | Entity reference       |
+|                                    | Identifier                 | field_identifier               | Text (plain)           |
+|                                    | Interview code             | field_interview_code           | Text (plain)           |
+|                                    | Interview line             | field_interview_line           | Text (plain)           |
+|                                    | Narrator                   | field_author                   | Entity reference       |
+|                                    | Person                     | field_person                   | Entity reference       |
+|                                    | Quote                      | field_quote                    | Text (formatted, long) |
+|                                    | Quote category             | field_quote_category           | Entity reference       |
+|                                    | Quote code                 | field_quote_code               | Text (plain)           |
+|                                    | Quote code (full)          | field_quote_code_full          | Text (plain)           |
+
 
 Některé z polí obsahují hodnoty z řízených slovníků (Vocabularies).
 Seznam Vocabularies ve faktografické databázi:
