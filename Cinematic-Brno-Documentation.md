@@ -1,6 +1,6 @@
 Contact email: digitalia@phil.muni.cz
 
-Updated: 23. 2. 2022
+Updated: 24. 2. 2022
 
 # Introduction
 
