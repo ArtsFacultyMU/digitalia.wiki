@@ -26,11 +26,11 @@ Základní informace o možnostech prohlížení a vyhledávání se nacházejí
 
 Platforma obsahuje indexy: 
 
-    DK FF Content (indexuje všechny záznamy typů Serial, Volume, Issue, Article, Book series, Book a Chapter); 
+* DK FF Content (indexuje všechny záznamy typů Serial, Volume, Issue, Article, Book series, Book a Chapter); 
 
-    DK FF Media (indexuje extrahované texty z PDF); 
+* DK FF Media (indexuje extrahované texty z PDF); 
 
-    DK FF Authors (indexuje všechny záznamy typů Author a Author ID). 
+* DK FF Authors (indexuje všechny záznamy typů Author a Author ID). 
 
 ## Obsah databáze 
 
@@ -44,13 +44,13 @@ DK FF MU obsahuje autorská díla zpřístupněná nejčastěji pod licencí [Cr
 
 DK FF MU obsahuje: 
 
-*     plné texty dokumentů ve formátu PDF; 
+* plné texty dokumentů ve formátu PDF; 
 
-*     obálky knih a čísel časopisů ve formátu PNG; 
+* obálky knih a čísel časopisů ve formátu PNG; 
 
-*     plné texty dokumentů ve formátech MOBI a EPUB; 
+* plné texty dokumentů ve formátech MOBI a EPUB; 
 
-*     audio přílohy ve formátu ZIP. 
+* audio přílohy ve formátu ZIP. 
 
 ### Metadata 
 
