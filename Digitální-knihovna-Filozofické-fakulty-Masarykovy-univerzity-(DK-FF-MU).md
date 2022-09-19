@@ -1,4 +1,4 @@
-Dokumentace 
+# Dokumentace 
 
 Kontaktní email: digitalia@phil.muni.cz  
 
@@ -6,11 +6,11 @@ Aktualizováno: 19. 9. 2022
 
 Zpracovali Josef Schwarz a Alžbeta Strakošová 
 
-# Představení  
+## Představení  
 
 Základní informace jsou dostupné na stránkách databáze v sekci [O projektu](https://digilib.phil.muni.cz/cs/about). 
 
-# Technická implementace 
+## Technická implementace 
 
 Obecný model databáze je popsán v [samostatném dokumentu](http://odkaz_na:_základní_technická_dokumentace_na_GitHubu). 
 
@@ -20,7 +20,7 @@ Soubory (dokumenty PDF, obrázky, e-knihy, audio přílohy) jsou v repozitáři 
 
 URI jednotlivých objektů:  `https://digilib.phil.muni.cz/cs/node/[id]`
 
-# Indexace a vyhledávání 
+## Indexace a vyhledávání 
 
 Základní informace o možnostech prohlížení a vyhledávání se nacházejí na stránkách databáze v sekci [Nápověda](https://digilib.phil.muni.cz/cs/help). 
 
@@ -32,15 +32,15 @@ Platforma obsahuje indexy:
 
     DK FF Authors (indexuje všechny záznamy typů Author a Author ID). 
 
-# Obsah databáze 
+## Obsah databáze 
 
 Obsah DK FF MU je popsán na stránkách databáze v sekci [Nápověda](https://digilib.phil.muni.cz/cs/help). 
 
-## Podmínky použití 
+### Podmínky použití 
 
 DK FF MU obsahuje autorská díla zpřístupněná nejčastěji pod licencí [Creative Commons Uveďte původ-Zachovejte licenci 4.0 Mezinárodní (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.cs), popř. pod licencí neurčenou. Většina dokumentů je volně přístupná a je možné s nimi nákladat v souladu s danými licencemi. 
 
-## Obsažené soubory 
+### Obsažené soubory 
 
 DK FF MU obsahuje: 
 
@@ -52,7 +52,7 @@ DK FF MU obsahuje:
 
     audio přílohy ve formátu ZIP. 
 
-## Metadata 
+### Metadata 
 
 DK FF MU ukládá metadata v Drupal Fields. Jednotlivé typy záznamů mají nadefinovaný seznam příslušných Fields. Při exportu metadat v schématu Dublin Core (DC) se tyto Fields namapují na prvky schématu DC. 
 
