@@ -12,7 +12,7 @@ Základní informace jsou dostupné na stránkách databáze v sekci [O projek
 
 ## Technická implementace 
 
-Obecný model databáze je popsán v [samostatném dokumentu](http://odkaz_na:_základní_technická_dokumentace_na_GitHubu). 
+Obecný model databáze je popsán v [samostatném dokumentu](https://github.com/ArtsFacultyMU/digitalia/wiki/Digitalia-MUNI-ARTS-%E2%80%93-z%C3%A1kladn%C3%AD-technick%C3%A1-dokumentace). 
 
 Jednotlivé záznamy ve DK FF MU jsou uloženy jako Drupal Nodes a seskupeny podle typu do Content types. Databáze obsahuje tyto Content types: Seriál, Ročník, Číslo, Článek, Knižní série, Kniha, Kapitola, Autor, Autor ID. 
 
