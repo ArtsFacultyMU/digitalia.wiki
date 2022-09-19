@@ -2,7 +2,7 @@ Kontaktní email: digitalia@phil.muni.cz
 
 Aktualizováno: 14. 9. 2022 
 
-Struktura systému 
+# Struktura systému 
 
 Fakultní datová infrastruktura [Digitalia MUNI ARTS](https://digitalia.phil.muni.cz/) je technicky založena na systému [Islandora](https://islandora.ca/), který se skládá z několika komponent: 
 
@@ -16,7 +16,7 @@ Fakultní datová infrastruktura [Digitalia MUNI ARTS](https://digitalia.phil.mu
 
 Podrobnější [diagram architektury](https://islandora.github.io/documentation/technical-documentation/diagram/) systému Islandora je součástí jeho [dokumentace](https://islandora.github.io/documentation/). 
 
-Indexace a vyhledávání 
+# Indexace a vyhledávání 
 
 Pro indexaci a vyhledávání v repozitáři se využívá Apache Solr. 
 
@@ -36,7 +36,7 @@ Při vyhledávání jsou ignorovány znaky patřící do těchto kategorií ([Un
 
     Punctuation, Open Characters 
 
-Servery, zálohování, integrita a autenticita 
+# Servery, zálohování, integrita a autenticita 
 
 Pro provoz systému se využívá infrastruktury pro provoz virtuálních serverů na Masarykově univerzitě postavené na technologii VMware umístěné na ÚVT MU. Operačním systémem je Ubuntu LTS (podle doporučení Islandora Community). 
 
@@ -44,7 +44,7 @@ Zálohování probíhá pravidelně na páskové zařízení systému Bacula spr
 
 V Drupalu se zaznamenávají změny v metadatech všech typů záznamů. Uživatelé s rolí Content editor mohou jednotlivé verze objektů (tzv. Revisions) zobrazit, porovnat, mazat nebo navrátit obsah k předchozí verzi. 
 
-Uživatelské role 
+# Uživatelské role 
 
 Obsah databází je zpřístupněný i nepřihlášeným uživatelům. Takový uživatel může prohlížet  jednotlivé záznamy a soubory, aplikovat filtry a využívat vyhledávání.   
 
@@ -52,6 +52,6 @@ Přihlášení uživatelé s rolí Content editor mají přístup k editačním 
 
 Obsah je přístupný také přes REST API. Podporované formáty pro metodu GET jsou csv, json a jsonld. 
 
-Ochrana osobních údajů 
+# Ochrana osobních údajů 
 
 Pro sledování využívanosti stránek je nasazen nástroj [Matomo](https://matomo.org/). Sbíraná data jsou uložena na lokálním serveru.
