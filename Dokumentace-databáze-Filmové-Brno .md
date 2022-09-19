@@ -229,11 +229,13 @@ Kompletní metadatové schéma faktografické databáze Filmové Brno.
 |                                    | Technical equipment        | field_technical_equipment      | Text (plain, long)     |
 |                                    |                            |                                |                        |
 | Cinema location                    | Title                      | title                          | Text (plain)           |
-|                                    | Address                    | field_address                  | Text (plain, long)     |
 |                                    | Cinema                     | field_cinema                   | Entity reference       |
+|                                    | Encyclopaedia of Brno      | field_encyclopaedia_of_brno    | Link                   |
 |                                    | From                       | field_from                     | Text (plain)           |
 |                                    | From (year)                | field_from_year                | Number (integer)       |
 |                                    | Geolocation                | field_geolocation              | Geolocation            |
+|                                    | Street name (current)      | field_street_name_current      | Text (plain)           |
+|                                    | Street name (historic)     | field_street_name_historic     | Text (plain, long)     |
 |                                    | To                         | field_to                       | Text (plain)           |
 |                                    | To (year)                  | field_to_year                  | Number (integer)       |
 |                                    |                            |                                |                        |
