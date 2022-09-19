@@ -18,7 +18,7 @@ Individual records in the DL FF MU are stored as Drupal Nodes and grouped by typ
 
 Files (PDF documents, images, e-books, audio attachments) are stored as Media entities in the repository. Media entities are then attached to individual Nodes. 
 
-URIs of individual objects: https://digilib.phil.muni.cz/en/node/[id] 
+URIs of individual objects: `https://digilib.phil.muni.cz/en/node/[id] `
 
 ## Indexing and searching 
 
