@@ -12,7 +12,7 @@ Basic information is available on the database website in the [About section](ht
 
 ## Technical implementation 
 
-The general database model is described in a [separate document](http://odkaz_na:_základní_technická_dokumentace_na_GitHubu). 
+The general database model is described in a [separate document](https://github.com/ArtsFacultyMU/digitalia/wiki/Digitalia-MUNI-ARTS-%E2%80%93-basic-technical-documentation). 
 
 Individual records in the DL FF MU are stored as Drupal Nodes and grouped by type into Content types. The database contains the following Content types: Serial, Volume, Issue, Article, Book series, Book, Chapter, Author, Author ID. 
 
@@ -26,11 +26,11 @@ Basic information about browsing and searching options can be found on the datab
 
 The platform includes indexes: 
 
-    DK FF Content (indexes all records of type Serial, Volume, Issue, Article, Book series, Book and Chapter); 
+* DK FF Content (indexes all records of type Serial, Volume, Issue, Article, Book series, Book and Chapter); 
 
-    DK FF Media (indexes extracted texts from PDF); 
+* DK FF Media (indexes extracted texts from PDF); 
 
-    DK FF Authors (indexes all records of Author and Author ID types). 
+* DK FF Authors (indexes all records of Author and Author ID types). 
 
 ## Database content 
 
@@ -44,52 +44,52 @@ DL FF MU contains works of authorship made available mostly under the [Creative 
 
 DL FF MU contains: 
 
-    full text documents in PDF format; 
+* full text documents in PDF format; 
 
-    covers of books and journal issues in PNG format; 
+* covers of books and journal issues in PNG format; 
 
-    full texts of documents in MOBI and EPUB formats; 
+* full texts of documents in MOBI and EPUB formats; 
 
-    audio attachments in ZIP format. 
+* audio attachments in ZIP format. 
 
 ### Metadata 
 
 DL FF MU stores metadata in Drupal Fields. Individual record types have a defined list of corresponding Fields. When exporting metadata in the Dublin Core (DC) schema, these Fields are mapped to elements of the DC schema. 
 
-The complete metadata schema of the DL FF MU is in a [separate file](http://dk_ff_metadata_fields.xlsx/). 
+The complete metadata schema of the DL FF MU is in a [separate file](https://github.com/ArtsFacultyMU/digitalia/wiki/List-of-metadata). 
 
 Some of the fields contain values from controlled vocabularies (Vocabularies). List of Vocabularies in the database: 
 
-DK FF: Category 
+* DK FF: Category 
 
-DK FF: Department 
+* DK FF: Department 
 
-DK FF: Department MU 
+* DK FF: Department MU 
 
-DK FF: Document types 
+* DK FF: Document types 
 
-DK FF: Domain 
+* DK FF: Domain 
 
-DK FF: Keywords 
+* DK FF: Keywords 
 
-DK FF: Monography section 
+* DK FF: Monography section 
 
-DK FF: PDF Origin 
+* DK FF: PDF Origin 
 
-DK FF: Rights 
+* DK FF: Rights 
 
-DK FF: Rights access 
+* DK FF: Rights access 
 
-DK FF: Section 
+* DK FF: Section 
 
-DK FF: Serial section 
+* DK FF: Serial section 
 
-DK FF: Status 
+* DK FF: Status 
 
-DK FF: Subject keywords 
+* DK FF: Subject keywords 
 
-DK FF: Subject PHNK 
+* DK FF: Subject PHNK 
 
-DK FF: Topic 
+* DK FF: Topic 
 
-DK FF: Language
+* DK FF: Language
