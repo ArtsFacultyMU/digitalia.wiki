@@ -1,6 +1,6 @@
-##### [Home](https://github.com/ArtsFacultyMU/digitalia/wiki)
+### [Home](https://github.com/ArtsFacultyMU/digitalia/wiki)
 
-##### Obecné informace a průvodce instalací / General Maintenance and Installation Guide
+### Obecné informace a průvodce instalací / General Maintenance and Installation Guide
 - [Setting up new server](https://github.com/ArtsFacultyMU/digitalia/wiki/Setting-up-new-server)
 - [Základní technická dokumentace (cs)](https://github.com/ArtsFacultyMU/digitalia/wiki/Digitalia-MUNI-ARTS-%E2%80%93-z%C3%A1kladn%C3%AD-technick%C3%A1-dokumentace)
 - [Basic technical documentation (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/Digitalia-MUNI-ARTS-%E2%80%93-basic-technical-documentation)
