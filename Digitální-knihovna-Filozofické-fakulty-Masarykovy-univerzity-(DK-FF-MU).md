@@ -56,7 +56,7 @@ DK FF MU obsahuje:
 
 DK FF MU ukládá metadata v Drupal Fields. Jednotlivé typy záznamů mají nadefinovaný seznam příslušných Fields. Při exportu metadat v schématu Dublin Core (DC) se tyto Fields namapují na prvky schématu DC. 
 
-Kompletní metadatové schéma DK FF MU se nachází v [samostatném souboru](http://dk_ff_metadata_fields.xlsx/). 
+Kompletní metadatové schéma DK FF MU se nachází v [samostatném souboru](https://github.com/ArtsFacultyMU/digitalia/wiki/List-of-metadata). 
 
 Některé z polí obsahují hodnoty z řízených slovníků (Vocabularies). Seznam Vocabularies v databázi: 
 
