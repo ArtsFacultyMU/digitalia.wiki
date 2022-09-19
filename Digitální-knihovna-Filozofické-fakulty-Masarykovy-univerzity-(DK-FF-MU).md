@@ -44,13 +44,13 @@ DK FF MU obsahuje autorská díla zpřístupněná nejčastěji pod licencí [Cr
 
 DK FF MU obsahuje: 
 
-    plné texty dokumentů ve formátu PDF; 
+*     plné texty dokumentů ve formátu PDF; 
 
-    obálky knih a čísel časopisů ve formátu PNG; 
+*     obálky knih a čísel časopisů ve formátu PNG; 
 
-    plné texty dokumentů ve formátech MOBI a EPUB; 
+*     plné texty dokumentů ve formátech MOBI a EPUB; 
 
-    audio přílohy ve formátu ZIP. 
+*     audio přílohy ve formátu ZIP. 
 
 ### Metadata 
 
@@ -60,36 +60,36 @@ Kompletní metadatové schéma DK FF MU se nachází v [samostatném souboru](
 
 Některé z polí obsahují hodnoty z řízených slovníků (Vocabularies). Seznam Vocabularies v databázi: 
 
-DK FF: Category 
+* DK FF: Category 
 
-DK FF: Department 
+* DK FF: Department 
 
-DK FF: Department MU 
+* DK FF: Department MU 
 
-DK FF: Document types 
+* DK FF: Document types 
 
-DK FF: Domain 
+* DK FF: Domain 
 
-DK FF: Keywords 
+* DK FF: Keywords 
 
-DK FF: Monography section 
+* DK FF: Monography section 
 
-DK FF: PDF Origin 
+* DK FF: PDF Origin 
 
-DK FF: Rights 
+* DK FF: Rights 
 
-DK FF: Rights access 
+* DK FF: Rights access 
 
-DK FF: Section 
+* DK FF: Section 
 
-DK FF: Serial section 
+* DK FF: Serial section 
 
-DK FF: Status 
+* DK FF: Status 
 
-DK FF: Subject keywords 
+* DK FF: Subject keywords 
 
-DK FF: Subject PHNK 
+* DK FF: Subject PHNK 
 
-DK FF: Topic 
+* DK FF: Topic 
 
-DK FF: Language
+* DK FF: Language
