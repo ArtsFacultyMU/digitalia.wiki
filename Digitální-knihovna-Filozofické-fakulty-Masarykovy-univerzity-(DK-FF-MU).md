@@ -1,5 +1,3 @@
-# Dokumentace 
-
 Kontaktní email: digitalia@phil.muni.cz  
 
 Aktualizováno: 19. 9. 2022 
