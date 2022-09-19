@@ -213,7 +213,8 @@ Complete metadata schema of the Film Brno factual database.
 
 | Content type                       | Label                      | Machine name                   | Field type             |
 |------------------------------------|----------------------------|--------------------------------|------------------------|
-| Cinema                             | District                   | field_district                 | Entity reference       |
+| Cinema                             | Title                      | title                          | Text (plain)           |
+|                                    | District                   | field_district                 | Entity reference       |
 |                                    | Identifier                 | field_identifier               | Text (plain)           |
 |                                    | Licence holder (company)   | field_licence_holder_company   | Entity reference       |
 |                                    | Licence holder (person)    | field_licence_holder_person    | Entity reference       |
