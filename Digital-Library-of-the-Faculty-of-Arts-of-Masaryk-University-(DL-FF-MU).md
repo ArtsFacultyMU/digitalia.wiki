@@ -6,7 +6,7 @@ Prepared by Josef Schwarz and Alžbeta Strakošová
 
 ## Introduction  
 
-Basic information is available on the database website in the [About section](https://digilib.phil.muni.cz/en/about). 
+Basic information is available on the database website in the [About] section(https://digilib.phil.muni.cz/en/about). 
 
 ## Technical implementation 
 
