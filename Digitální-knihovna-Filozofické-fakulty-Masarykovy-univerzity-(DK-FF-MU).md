@@ -36,7 +36,7 @@ Obsah DK FF MU je popsán na stránkách databáze v sekci [Nápověda](https:
 
 ### Podmínky použití 
 
-DK FF MU obsahuje autorská díla zpřístupněná nejčastěji pod licencí [Creative Commons Uveďte původ-Zachovejte licenci 4.0 Mezinárodní (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.cs), popř. pod licencí neurčenou. Většina dokumentů je volně přístupná a je možné s nimi nákladat v souladu s danými licencemi. 
+DK FF MU obsahuje autorská díla zpřístupněná nejčastěji pod licencemi [Creative Commons Uveďte původ-Zachovejte licenci ](https://creativecommons.org/licenses/by-sa/4.0/deed.cs)[(CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/deed.cs)[)](https://creativecommons.org/licenses/by-sa/4.0/deed.cs) a [Creative Commons Uveďte původ-Neužívejte komerčně-Nezpracovávejte (CC BY-NC-ND)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.cs), popř. pod licencí neurčenou. Většina dokumentů je volně přístupná a je možné s nimi nákladat v souladu s danými licencemi. 
 
 ### Obsažené soubory 
 
