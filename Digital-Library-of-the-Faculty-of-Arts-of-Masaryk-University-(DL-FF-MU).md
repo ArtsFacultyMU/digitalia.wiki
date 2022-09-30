@@ -36,7 +36,7 @@ The content of the DL FF MU is described on the database pages in the [Help](htt
 
 ### Terms of use 
 
-DL FF MU contains works of authorship made available mostly under the [Creative Commons Attribution-Share 4.0 International (CC BY-SA 4.0) license](https://creativecommons.org/licenses/by-sa/4.0/deed), or under an unspecified license. Most of the documents are freely available and can be handled in accordance with their respective licenses. 
+DL FF MU contains works of authorship made available mostly under the licences [Creative Commons Attribution-Share (CC BY-SA) ](https://creativecommons.org/licenses/by-sa/4.0/deed) and Creative Commons Attribution-NonCommercial-NoDerivatives (CC BY-NC-ND), or under an unspecified license. Most of the documents are freely available and can be handled in accordance with their respective licenses. 
 
 ### Files included 
 
