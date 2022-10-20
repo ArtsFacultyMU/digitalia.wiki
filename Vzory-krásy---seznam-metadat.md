@@ -39,3 +39,4 @@
 |              | Způsob použití         | field_object_description        | Text (prostý, dlouhý)     |
 |              | Základ tkaniny         | field_technique_base_type_desc  | Text (prostý, dlouhý)     |
 |              | Záznam zpracován       | field_date_of_documentation     | Datum                     |
+|              | Země původu            | field_cultural_context          | Odkaz na entitu           |   
