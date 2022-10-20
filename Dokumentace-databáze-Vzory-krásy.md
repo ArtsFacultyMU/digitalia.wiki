@@ -1,4 +1,4 @@
-**Kontaktní email**: <digitalia@phil.muni.cz>
+Kontaktní email: <digitalia@phil.muni.cz>
 
 Aktualizováno: 23. 9. 2022
 
