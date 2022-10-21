@@ -18,3 +18,8 @@
 - #### [Dokumentace (cs)](https://github.com/ArtsFacultyMU/digitalia/wiki/Digit%C3%A1ln%C3%AD-knihovna-Filozofick%C3%A9-fakulty-Masarykovy-univerzity-(DK-FF-MU))
 - #### [Documentation (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/Digital-Library-of-the-Faculty-of-Arts-of-Masaryk-University-(DL-FF-MU))
 - #### [Seznam metadat / List of metadata (cs/en)](https://github.com/ArtsFacultyMU/digitalia/wiki/List-of-metadata)
+
+### Vzory krásy / Beauty Patterns
+- #### [Dokumentace (cs)](https://github.com/ArtsFacultyMU/digitalia/wiki/Dokumentace-databáze-Vzory-krásy)
+- #### [Documentation (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/Beauty-Patterns-Documentation)
+- #### [Seznam metadat (cs)](https://github.com/ArtsFacultyMU/digitalia/wiki/Vzory-krásy---seznam-metadat) / [List of metadata (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/Beauty-Patterns---list-of-metadata)
