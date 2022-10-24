@@ -38,7 +38,7 @@ Platforma Vzory krásy obsahuje díla zpřístupněná pod licencí [Creative Co
 
 VK ukládá metadata v Drupal Fields. Jednotlivé typy záznamů mají nadefinovaný seznam příslušných Fields. Při exportu metadat v schématu Dublin Core (DC) se tyto Fields namapují na prvky schématu DC. 
 
-Kompletní metadatové schéma VK  se nachází v [samostatném souboru](https://github.com/ArtsFacultyMU/digitalia/wiki/VK_List-of-metadata). 
+Kompletní metadatové schéma VK  se nachází v [samostatném souboru](https://github.com/ArtsFacultyMU/digitalia/wiki/Vzory-krásy---seznam-metadat). 
 
 Některé z polí obsahují hodnoty z řízených slovníků (Vocabularies). Seznam Vocabularies v databázi: 
 
