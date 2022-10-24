@@ -38,7 +38,7 @@ The Beauty Patterns platform contains works made available under a [Creative Com
 
 BP stores metadata in Drupal Fields. Each record type has a defined list of corresponding Fields. When exporting metadata in the Dublin Core (DC) schema, these Fields are mapped to DC schema elements. 
 
-The complete BP metadata schema is in a [separate file](https://github.com/ArtsFacultyMU/digitalia/wiki/VK_List-of-metadata). 
+The complete BP metadata schema is in a [separate file](https://github.com/ArtsFacultyMU/digitalia/wiki/Beauty-Patterns---list-of-metadata). 
 
 Some of the fields contain values from controlled vocabularies (Vocabularies). List of Vocabularies in the database: 
 
