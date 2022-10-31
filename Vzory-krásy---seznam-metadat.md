@@ -28,7 +28,7 @@
 |              | Struktura tkaniny      | field_technique_structure       | Text (prostý, dlouhý)     |
 |              | Stylové období         | field_style_period              | Odkaz na entitu           |
 |              | Šířka dekoru (min.)    | field_measurements_width_cm     | Číslo (s plovoucí čárkou) |
-|              | Technika základu       | field_tehcnique_base_type       | Odkaz na entitu           |
+|              | Technika základu       | field_technique_base_type       | Odkaz na entitu           |
 |              | Typ dekoru             | field_pattern_type              | Odkaz na entitu           |
 |              | Typ osnovy             | field_technique_wrap            | Odkaz na entitu           |
 |              | Typ předmětu           | field_object_type_basic         | Odkaz na entitu           |
