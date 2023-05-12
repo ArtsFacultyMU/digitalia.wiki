@@ -22,17 +22,19 @@ The [Islandora](https://islandora.ca/) system is composed of several components:
 
 A more detailed [diagram of the architecture](https://islandora.github.io/documentation/technical-documentation/diagram/) of Islandora is part of its [documentation](https://islandora.github.io/documentation/). 
 
-Individual entries in the Projectiles database are stored as Drupal Nodes, grouped according to Content Type. The Projectiles database includes four content types: Culture, Site, Grave/Feature and Arrow. 
+Individual entries in the Projectiles database are stored as Drupal Nodes, grouped according to Content Type. The Projectiles database includes five content types: Culture, Site, Grave/Feature, Arrowhead and Wristguard. 
 
-Files are stored in the repository as Media; these are subsequently attached to individual Arrows. They represent the 3D models of arrows (OBJ and PLY formats), photographs and layouts from 3D models (TIFF, PNG and JPEG formats). Photos and drawings can be viewed online using [PhotoSwipe](https://photoswipe.com/) viewer. All files are available for download.  
+Files are stored in the repository as Media; these are subsequently attached to individual Arrowheads and Wristguards. They represent the 3D models of projectiles (OBJ and PLY formats), photographs and layouts from 3D models (TIFF, PNG and JPEG formats). Photos and drawings can be viewed online using [PhotoSwipe](https://photoswipe.com/) viewer. All files are available for download.  
 
 ### Indexing and searching 
 
 Indexing and searching in the repository is provided by Apache Solr. 
 
-The search box is located on the home page and it is also available in the upper right corner. The user can view Culture, Site and Arrow object types using their name or metadata. The autocomplete function suggests to the user the names of suitable Nodes and allows quick navigation in the database. 
+The search box is located on the home page and it is also available in the upper right corner. The user can view Culture, Site, Arrowhead and Wristguard object types using their name or metadata. The autocomplete function suggests to the user the names of suitable Nodes and allows quick navigation in the database. 
 
-Search results on the Arrows page can be filtered by Culture, Site, Serration, or Tip Fracture fields and sorted by name, date added, weight, or dimension. 
+Search results on the Arrowheads page can be filtered by Culture, Site, Serration, or Tip Fracture fields and sorted by name, date added, weight, or dimension. 
+
+Search results on the Writguards page can be filtered by Culture or Site fields and sorted by name, date added, or dimension. 
 
 Searching ignores characters in the following categories ([Unicode Character Categories](https://www.compart.com/en/unicode/category/)): 
 - Punctuation, Connector Characters 
@@ -49,22 +51,22 @@ System operation uses the infrastructure for the operation of virtual servers at
 
 Backup is performed periodically using a Bacula-based tape device, managed by the Institute of Computer Science, Masaryk University. 
 
-All changes in the Arrows metadata are recorded in Drupal. Users with the Contributor role can view, compare or delete versions of objects (i.e., Revisions), or restore previous versions of the contents. 
+All changes in the Arrowheads and Wristguards metadata are recorded in Drupal. Users with the Contributor role can view, compare or delete versions of objects (i.e., Revisions), or restore previous versions of the contents. 
 
 ### User roles 
 
-The content of the Projectiles database is accessible also to unlogged users. Such users can view arrow metadata and files and search the contents of the database. All types of files listed below [[Included files]](#database-breakdown-and-contained-files) are available for download.
+The content of the Projectiles database is accessible also to unlogged users. Such users can view Arrowheads and Wristguards metadata and files and search the contents of the database. All types of files listed below [[Included files]](#database-breakdown-and-contained-files) are available for download.
 
 Registered users can log in at [https://projectiles.phil.muni.cz/user/login](https://projectiles.phil.muni.cz/user/login).
 
-Logged in users with the Contributor role have access to arrow edit forms. They can also manage versions of objects (see Servers, backup, integrity, and authenticity).
+Logged in users with the Contributor role have access to Arrowheads and Wristguards edit forms. They can also manage versions of objects (see Servers, backup, integrity, and authenticity).
 
 An [OAI-PMH endpoint](http://projectiles.phil.muni.cz/oai/request?metadataPrefix=oai_dc&verb=ListRecords) has been created for all database entries for sharing the metadata in DC. 
 
 The contents of the database are accessible via the REST API. The following formats are supported for the GET method: CSV, JSON, and JSONLD. 
 
 - URI of individual objects: `https://projectiles.phil.muni.cz/node/[object_id]`
-- REST endpoint for accessing all arrows in database: `https://projectiles.phil.muni.cz/arrows/export`
+- REST endpoint for accessing all projectiles in database: `https://projectiles.phil.muni.cz/arrows/export`
 
 To access a resource you need to specify a format using the _format= argument which is appended to the end of the URI after a ?. The following formats are supported for the GET method: XML, JSON and JSONLD.
 
@@ -83,20 +85,20 @@ The Projectiles factual database is a copyright database including elements of p
 
 ### Database breakdown and contained files 
 
-The database is divided into several levels. The highest hierarchical level represents Culture collections, which contain Sites (geographical locations of findings), which further include Graves/Features (features). Entries within these collections are Arrows, representing individual arrows. 
+The database is divided into several levels. The highest hierarchical level represents Culture collections, which contain Sites (geographical locations of findings), which further include Graves/Features (features). Entries within these collections are Arrowheads and Wristguards.
 
-Files (photos, 3D models, layouts from 3D models) are attached to each arrow. Formats of files attached to arrow entries include JPEG, MTL, PLY, OBJ, TIFF, PNG. 
+Files (photos, 3D models, layouts from 3D models) are attached to each Arrowhead and Wristguard Node. Formats of files attached include JPEG, MTL, PLY, OBJ, TIFF, PNG. 
 
 ### Metadata 
 
-The Projectiles database stores its metadata in [Drupal Fields](https://www.drupal.org/docs/user_guide/en/planning-data-types.html#s-what-is-a-field). Individual entries at the Arrows level have a defined list of applicable Fields. 
+The Projectiles database stores its metadata in [Drupal Fields](https://www.drupal.org/docs/user_guide/en/planning-data-types.html#s-what-is-a-field). Individual entries at the Arrowheads or Wristguards level have a defined list of applicable Fields. 
 
 When exporting the metadata in the DC schema, the selected fields are mapped to the DC schema elements.  
 
 Table of basic metadata: 
 | Field | Field Id | Required | Public | Repeatable | Description | DC URI |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| Title | title | Yes | Yes | No | Arrow title | http://purl.org/dc/terms/title |
+| Title | title | Yes | Yes | No | Title | http://purl.org/dc/terms/title |
 | Identifier | field_identifier | Yes | Yes | No | Identifier | http://purl.org/dc/terms/identifier |
 | Format | field_format | Yes | No | No | Format | http://purl.org/dc/terms/format |
 | Licence | field_licence | Yes | Yes | No | Rights and licences | http://purl.org/dc/terms/rights | 
