@@ -14,6 +14,10 @@ Herbaria manuscripta is realised using [Islandora Open-Source Digital Asset Mana
 
 Individual records are stored as Drupal Nodes and grouped by type into Content Types. URIs of the individual objects: https://www.herbaria.phil.muni.cz/en/node/[id] and taxonomy terms: https://herbaria-devel.phil.muni.cz/en/taxonomy/term/[id].
 
+[GitHub repository for configuration files](https://github.com/ArtsFacultyMU/digitalia-config-herbaria.phil.muni.cz)
+
+[GitHub repository for platform-specific modifications](https://github.com/ArtsFacultyMU/digitalia-theme-herbaria.phil.muni.cz) to the [Digitalia theme](https://github.com/ArtsFacultyMU/digitalia-general-theme-muni_style)
+
 # Database contents 
 
 An overview of the content of Herbaria can be found in the [Help section](http://www.beauty-patterns.org/en/help). 
