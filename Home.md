@@ -23,3 +23,6 @@
 - #### [Dokumentace (cs)](https://github.com/ArtsFacultyMU/digitalia/wiki/Dokumentace-databáze-Vzory-krásy)
 - #### [Documentation (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/Beauty-Patterns-Documentation)
 - #### [Seznam metadat (cs)](https://github.com/ArtsFacultyMU/digitalia/wiki/Vzory-krásy---seznam-metadat) / [List of metadata (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/Beauty-Patterns---list-of-metadata)
+
+### Herbaria manuscripta
+- #### [Documentation (en)](https://github.com/ArtsFacultyMU/digitalia/wiki/Herbaria-manuscripta-documentation-(en))
