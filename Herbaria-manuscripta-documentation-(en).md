@@ -1,6 +1,6 @@
 Contact email: digitalia@phil.muni.cz  
 
-Updated: 6 Jun 2024
+Updated: 13 Jun 2024
 
 Prepared by Illyria Brejchová
 
@@ -8,7 +8,7 @@ Prepared by Illyria Brejchová
 
 Basic information about the [Herbaria manuscripta](https://herbaria.phil.muni.cz/) platform is available on the database website in the [About section](https://herbaria.phil.muni.cz/en/about). 
 
-# Technical implementation 
+# Technical Implementation 
 
 Herbaria manuscripta is realised using [Islandora Open-Source Digital Asset Management](https://www.islandora.ca/) and is part of the Digitalia MUNI ARTS infrastructure. It's basic technical documentation can be found in a [separate document](https://github.com/ArtsFacultyMU/digitalia/wiki/Digitalia-MUNI-ARTS-%E2%80%93-basic-technical-documentation). 
 
@@ -18,7 +18,7 @@ Individual records are stored as Drupal Nodes and grouped by type into Content T
 
 [GitHub repository for platform-specific modifications](https://github.com/ArtsFacultyMU/digitalia-theme-herbaria.phil.muni.cz) to the [Digitalia theme](https://github.com/ArtsFacultyMU/digitalia-general-theme-muni_style)
 
-# Database contents 
+# Database Contents 
 
 An overview of the content of Herbaria can be found in the [Help section](http://www.beauty-patterns.org/en/help). 
 
@@ -99,9 +99,9 @@ The Data Field field groups four fields:
 - User that identified the entity (Entity Reference)
 - Note (Text (plain, long))
 
-**Exporting data**
+## Exporting data
 
-CSV
+**CSV**
 
 [https://herbaria.phil.muni.cz/en/export/herbals.csv](https://herbaria.phil.muni.cz/en/export/herbals.csv)
 
@@ -113,16 +113,37 @@ CSV
 
 [https://herbaria.phil.muni.cz/export/medieval-medicaments.csv](https://herbaria.phil.muni.cz/export/medieval-medicaments.csv)
 
-Dublin core OAI-PMH - TO DO
+**Dublin Core OAI-PMH**
+
+OAI-PMH is the main way in which data from Herbaria manuscripta is contributed to aggregating platforms, such as [LINDAT/CLARIAH-CZ](https://lindat.mff.cuni.cz/). Since the data in Herbaria manuscripta is highly specialized and not all of it would make sense outside of this platform's context, only the central content type of the platform - that is the texts within manuscripts (the copies of herbals) - is shared via OAI-PMH. However, metadata from related content types (manuscripts, herbal entries) are also reflected in the Dublin Core records.
+
+Endpoint: [https://herbaria.phil.muni.cz/oai/request?verb=ListRecords&metadataPrefix=oai_dc](https://herbaria.phil.muni.cz/oai/request?verb=ListRecords&metadataPrefix=oai_dc)
+
+The mapping is realized using the Metatag module and tokens, the available Drupal tokens have been expanded by the [Digitalia Token module](https://github.com/ArtsFacultyMU/digitalia-module-digitalia_muni_token)
+
+| Dublin Core Element  | Herbaria manuscripta field relative to 'Text in Manuscript' |
+| -------------------- | ----------------------------------------------------------- |
+| title                | [node:field_work] ([node:field_manuscript])                 |
+| subject              | medieval medicine, herbs, [digitalia_muni:field_herbal:herbal_entry:title] |
+| description          | This text is part of the manuscript [digitalia_muni:field_manuscript:manuscript:title], [node:field_foliation]. It starts with the incipit: "[node:field_incipit]" and ends with the explicit: "[node:field_explicit]". [node:field_note] |
+| publisher            |        |
+| date                 | [digitalia_muni:field_manuscript:manuscript:field_dating_interval] |
+| type                 | [node:field_type] |
+| format               | text
+| language             | [node:text_language]                                        |
+| identifier           | [node:url:absolute]                                         |
+| relation             | [digitalia_muni:field_manuscript:manuscript:field_link:uri] |
+| rights               |       |
+| coverage             | Central Europe, Middle Ages                                 |
 
 REST API - TO DO
 
-**Indexing and searching**
+## Indexing and searching
 
 Basic information about browsing and searching options can be found in the [Help section](http://www.herbaria.phil.muni.cz/en/help) of the database website. 
 
 The index for full text search on the platform contains the pages of all content types.
 
-**Terms of use**
+## Terms of use
 
 TO DO
