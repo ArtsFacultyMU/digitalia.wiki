@@ -1,6 +1,6 @@
 Contact email: digitalia@phil.muni.cz  
 
-Updated: 13 Jun 2024
+Updated: 23 Jul 2024
 
 Prepared by Illyria Brejchová
 
@@ -12,7 +12,7 @@ Basic information about the [Herbaria manuscripta](https://herbaria.phil.muni.cz
 
 Herbaria manuscripta is realised using [Islandora Open-Source Digital Asset Management](https://www.islandora.ca/) and is part of the Digitalia MUNI ARTS infrastructure. It's basic technical documentation can be found in a [separate document](https://github.com/ArtsFacultyMU/digitalia/wiki/Digitalia-MUNI-ARTS-%E2%80%93-basic-technical-documentation). 
 
-Individual records are stored as Drupal Nodes and grouped by type into Content Types. URIs of the individual objects: https://www.herbaria.phil.muni.cz/en/node/[id] and taxonomy terms: https://herbaria-devel.phil.muni.cz/en/taxonomy/term/[id].
+Individual records are stored as Drupal Nodes and grouped by type into Content Types. URIs of the individual objects: https://www.herbaria.phil.muni.cz/en/node/[id] and taxonomy terms: https://herbaria.phil.muni.cz/en/taxonomy/term/[id].
 
 [GitHub repository for configuration files](https://github.com/ArtsFacultyMU/digitalia-config-herbaria.phil.muni.cz)
 
@@ -20,17 +20,19 @@ Individual records are stored as Drupal Nodes and grouped by type into Content T
 
 # Database Contents 
 
-An overview of the content of Herbaria can be found in the [Help section](http://www.beauty-patterns.org/en/help). 
+An overview of the content of Herbaria can be found in the [Help section](https://herbaria.phil.muni.cz/en/help). 
 
 **Metadata**
 
-Herbaria stores metadata in Drupal Fields. Each record type has a defined list of corresponding Fields. When exporting metadata in the Dublin Core (DC) schema, these Fields are mapped to DC schema elements. 
+Herbaria stores metadata in Drupal Fields. Each record type has a defined list of corresponding Fields. When exporting metadata in the Dublin Core (DC) schema, some of these fields are mapped to DC schema elements. 
 
 |Content type|Label|Machine name|Field type|Note|
 |---|---|---|---|---|
-|Manuscript|Bibliography|field_reference|Entity reference||
+|Manuscript|Bibliography|field_bibliography|Data field||
 ||Dating|field_dating|Text (plain)||
 ||Dating Interval|field_dating_interval|Entity reference||
+||Created after|field_created_after|Number (integer)|earliest estimate|
+||Created before|field_created_before|Number (integer)|latest estimate|
 ||Institution|field_institution|Entity reference||
 ||Known as|field_known_as|Text (plain)|common name of manuscript|
 ||Link|field_link|Link|link to digitalization|
@@ -43,7 +45,7 @@ Herbaria stores metadata in Drupal Fields. Each record type has a defined list o
 ||Link|field_link|Link||
 ||Mother institution|field_member_of|Entity reference|for linking subinstitutions to mother institutions|
 ||Model|field_model|Entity reference||
-|Text in Manuscript|Bibliography|field_reference|Entity reference||
+|Text in Manuscript|Bibliography|field_bibliography|Data field||
 ||Explicit|field_explicit|Text (plain, long)||
 ||Foliation|field_foliation|Text (plain)||
 ||Incipit|field_incipit|Text (plain, long)||
@@ -54,21 +56,19 @@ Herbaria stores metadata in Drupal Fields. Each record type has a defined list o
 ||Type|field_type|Entity reference||
 ||Unified Title|field_work|Entity reference||
 |Herbal entry|Effects|field_effects|Entity reference||
+||Bibliography|field_bibliography|Data field||
 ||Foliation|field_foliation|Text (plain)||
 ||Herbal|field_herbal|Entity reference||
-||Modern identifications of the medicament|field_botanical_identification|Data Field||
+||Modern identifications of the simple medicine|field_botanical_identification|Data Field||
 ||Note|field_note|Text (formatted, long)||
 ||Private note|field_private_note|Text (plain, long)||
 ||Order of entry|field_order_of_entry|Number (integer)||
-||Transliteration of herbal entry|field_work|Text (formatted, long)||
-||Unified medieval name|field_medieval_identification|Data Field||
-|Unified Medieval Name of Medicament|Czech name identification|field_czech_name_identification|Data Field||
-||German name identification|field_german_name_identification|Data Field||
-||Latin name identification|field_latin_name_identification|Data Field||
+||Transcription of herbal entry|field_work|Text (formatted, long)||
+||Glosses|field_gloses|Data Field||
 ||Note|field_note|Text (formatted, long)||
 ||Private note|field_private_note|Text (plain, long)||
 |User|Link|field_link|Link||
-||Expertise|field_expertise.|Text (plain)||
+||Expertise|field_expertise|Text (plain)||
 ||User|field_user|Entity reference|Link to user account|
 |Bibliographic citation|Citation|field_citation|Text (formatted, long)||
 
@@ -77,27 +77,35 @@ Herbaria stores metadata in Drupal Fields. Each record type has a defined list o
 | Certainty Scale                     |                      |                          |                        |                       |
 | City                                | Authority Link       | field_authority_link     | Authority Link.        |                       |
 | Country                             | Authority Sources    | field_authority_link     | Authority Link         |                       |
-| Czech name                          | Bibliography         | field_reference          | Entity reference       |                       |
 | Datation                            |                      |                          |                        |                       |
 | Effects                             |                      |                          |                        |                       |
 | Genre                               | Authority Sources    | field_authority_link     | Authority Link         |                       |
-| German name                         | Bibliography         | field_reference          | Entity reference       |                       |
 | Herbal entry type                   |                      |                          |                        |                       |
 | Language                            | Authority Sources    | field_authority_link     | Authority Link         | of text in manuscript |
-| Latin Name                          | Bibliography         | field_reference          | Entity reference       |                       |
-| Modern identification of medicament | Bibliography         | field_reference          | Entity reference       |                       |
+| Modern Name of Simple Medicine      | Bibliography         | field_bibliography       | Data field       |                       |
 |                                     | Type                 | field_herbal_entry_type  | Entity reference       |                       |
-|                                     | Links                | field_authority_link     | Authority Link         |                       |
+|                                     | Links                | field_authority_link     | Authority Link         | Links to databases with more information about this simple medicine |
 |                                     | Effects              | field_effects            | Entity reference       |                       |
-| Unified Title of Text               | Bibliography         | field_reference          | Entity reference       |                       |
-|                                     | Note on bibliography | field_note_on_references | Text (formatted, long) |                       |
+|                                     | Common Czech Name    | field_common_czech_name  | Text (plain) | |
+|                                     | Common English Name  | field_common_english_name | Text (plain) | |
+| Type of recording | | | | Transcription or transliteration |
+| Unified Title of Text               | Bibliography         | field_bibliography          | Data field       |                       |
 
-The Data Field field groups four fields:
 
-- Reference to identified entity (Entity Reference)
-- Certainty of identification (Entity Reference)
-- User that identified the entity (Entity Reference)
+The Modern identifications of the simple medicine Data Field groups four fields:
+- Reference to identified entity (Entity Reference - Modern identification of medicine)
+- Certainty of identification (Entity Reference - Certainty taxonomy)
+- User that identified the entity (Entity Reference - User)
 - Note (Text (plain, long))
+
+The Bibliography Data Field groups two fields:
+- Reference (Text (plain, long))
+- Note (Text (plain, long))
+
+The Glosses Data Field groups three fields:
+- Language (Entity Reference - Language taxonomy)
+- Type (Entity Reference - Type of recording taxonomy)
+- Gloss (Text (plain, long))
 
 ## Exporting data
 
@@ -136,7 +144,6 @@ The mapping is realized using the Metatag module and tokens, the available Drupa
 | rights               |       |
 | coverage             | Central Europe, Middle Ages                                 |
 
-REST API - TO DO
 
 ## Indexing and searching
 
@@ -144,6 +151,12 @@ Basic information about browsing and searching options can be found in the [Help
 
 The index for full text search on the platform contains the pages of all content types.
 
+## Roles
+
+**Content editor** - can create, edit, and delete all content relevant to the Herbaria manusripta platform. Changes are saved as revisions.
+
+**Contributor** - can add modern identifications to herbal entries and edit the Moden Names of Simple Medicines taxonomy.
+
 ## Terms of use
 
-TO DO
+The Herbaria manuscripta dataset authored and created by Masaryk University, can be used in accordance with the Creative Commons license terms: [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/).
