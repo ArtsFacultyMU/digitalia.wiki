@@ -1,19 +1,15 @@
-1. Install Islandora: 
-   1. Clone the actual playbook from [https://github.com/Islandora-Devops/islandora-playbook.git](https://github.com/Islandora-Devops/islandora-playbook.git)
-   1. Change to the islandora-playbook dir and run: `cp -r inventory/vagrant inventory/production`
-   1. Clone this repository [https://github.com/ArtsFacultyMU/digitalia.git](https://github.com/ArtsFacultyMU/digitalia.git)
-   1. Copy the digitalia/maintenance/remote-install to /tmp
-   1. Edit the /tmp/remote-install/islandora-remote-setup shell script and set up necessary variables.
-   1. Run `./islandora-remote-setup`
-   1. Change to islandora-playbook dir and run `ansible-galaxy install -r requirements.yml`
-   1. `sed -i "s/\(login_.*\)/#\1/" roles/internal/Islandora-Devops.fcrepo/tasks/db-mysql.yml` (this corrects a known bug)
-   1. `ansible-playbook -i inventory/production playbook.yml -e "islandora_distro=ubuntu/focal64"` (this step may take up to 30 minutes)
+1. Server setup and pre installation steps:
+   1. Ask CIT to set up new server, install Ubuntu 22. Optional: set up the server via Ansible, see [Ansible in GitLab ICS MUNI](https://gitlab.ics.muni.cz/kic/ansible), and _servers_setup_ playbook, contact [kic_admins@ics.muni.cz](mailto:kic_admins@ics.muni.cz) for details). 
+   1. Prepare Ansible environment, see [Digitalia Ansible](https://github.com/ArtsFacultyMU/digitalia-ansible) and run the playbook `islandora_preinstall_playbook.yml` on the server where Islandora is about to install. It is necessary to prepare a password for _islandora_ user and copy a public key that will be used by Islandora Ansible install under _islandora_ user via `become: islandora`. 
+      ```shell
+      ansible-playbook --limit '<server_domain_name>' digitalia-ansible/playbooks/islandora_preinstall_setup.yml -e "islandora_password='<islandora_user_password>'" -e "ansible_ssh_public_key_file='<path_to_your_ssh_public_key_used_for_ansible_setup>'"
+        ```   
+1. Islandora installation 
+   1. Follow the official [Ansible Playbook: Deploying to a remote environment](https://islandora.github.io/documentation/installation/playbook/#deploying-to-a-remote-environment). The last two steps `ansible-playbook -i inventory/production playbook.yml ...` may take 20 minutes.
 
-1. Move neccessary files to a server (for securing Drupal etc.)
-   1. Change back to digitalia/maintenance and run `./build_initial_distrib`
-   1. Copy archive to server `scp distrib.tar.bz2 root@<server>:`
+1. Postinstallation set up
+   1. Optional: set up https via `ansible-playbook --limit="<server_name>" playbooks/letsencrypt.yml`, see [Ansible in GitLab ICS MUNI](https://gitlab.ics.muni.cz/kic/ansible)
+   1. Run `ansible-playbook --limit="<server_name>" playbooks/islandora_postinstall_setup.yml` 
 
-1. Finalize installation (securing Drupal, set up permissions etc.) **on the server side** 
-   1. `cd /root/ && tar -jxvf distrib.tar.bz2`
-   1. `cd  /root/distrib/ &&  ./islandora-security-setup [devel|production]`
-   1. Check and set crontab files for both _root_ and _islandora_ users, the templates can be found at _/root/distrib/islandora-[root|islandora]-crontab_ (e. g. `cat islandora-root-crontab | crontab -` and `cat islandora-islandora-crontab | crontab -u islandora -`) 
+
+
